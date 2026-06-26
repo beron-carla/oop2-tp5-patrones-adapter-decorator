@@ -3,14 +3,12 @@ package ejercicio6decorator;
 
 public class Main {
     public static void main(String[] args) {
+        //con decorator
         var torta = new ConBañoChocolate(new TortaChocolate());
         System.out.println(torta.descripcion());
 
-        //solucion con builder
-        //y tests
-        //el constructor de builder setea que tipo de torta
-        //y despues dar opcionalmente decoradores
-        //ver ejemplo de Noticia
-//con builder solo se exponen los metodos decoradores
+        //con builder
+        var tortaRocklets = new TortaBuilder(new TortaChocolate()).conRocklets().build();
+        System.out.println(tortaRocklets.descripcion());
     }
 }
