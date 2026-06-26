@@ -11,7 +11,7 @@ public class ConcursoEnvioMail extends ConcursoDecorator{
 
     @Override
     public void nuevaInscripcion(Participante participante, LocalDate fechaInscripcion) {
-        super.concurso.nuevaInscripcion(participante, fechaInscripcion);
+        super.nuevaInscripcion(participante, fechaInscripcion);
         servicioEmail.enviarCorreo(participante.email, "Inscripcion","Su inscripción al concurso fue exitosa.");
     }
 }
