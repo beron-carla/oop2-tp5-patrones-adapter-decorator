@@ -1,10 +1,8 @@
 package ejercicio4decoratorbuilder;
 
 public class ComboBuilder {
-    private Combo combo;
     private Combo comboFinal;
     public ComboBuilder(Combo combo){
-        this.combo = combo;
         this.comboFinal = combo;
     }
     public ComboBuilder conTomate(){

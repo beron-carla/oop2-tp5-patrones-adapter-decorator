@@ -13,5 +13,10 @@ public class Main {
         Concurso concurso = new ConcursoEnvioMail(new ConcursoBasico(1,"Concurso A", fechaInicio, fechaFin), servicioEmail);
         concurso.nuevaInscripcion(participante, fechaInicio);
 
+        //usando builder
+        Participante participante1 = new Participante(2,"Jose", "23432321", "j@gmail.com");
+        var concurso1 = new ConcursoBuilder(new ConcursoBasico(2, "Concurso B", fechaInicio, fechaFin));
+        concurso1.inscripcionConEnvioDeEmail(new ServiceMailSimulator());
+
     }
 }

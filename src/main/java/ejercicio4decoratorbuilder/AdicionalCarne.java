@@ -11,11 +11,11 @@ public class AdicionalCarne extends ComboDecorator {
 
     @Override
     public float precio() {
-        return this.combo.precio() + PRECIO_CARNE;
+        return super.combo.precio() + PRECIO_CARNE;
     }
 
     @Override
     public String descripcion() {
-        return this.combo.descripcion() +" ,Adicional Carne";
+        return super.descripcion() +" ,Adicional Carne";
     }
 }

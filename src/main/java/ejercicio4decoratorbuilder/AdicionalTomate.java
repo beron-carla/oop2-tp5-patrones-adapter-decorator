@@ -15,6 +15,6 @@ public class AdicionalTomate extends ComboDecorator {
 
     @Override
     public String descripcion() {
-        return this.combo.descripcion() +" ,Adicional Tomate";
+        return super.descripcion() +" ,Adicional Tomate";
     }
 }

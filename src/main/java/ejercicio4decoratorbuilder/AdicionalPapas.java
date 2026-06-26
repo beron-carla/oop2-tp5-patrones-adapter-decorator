@@ -16,6 +16,6 @@ public class AdicionalPapas extends ComboDecorator {
 
     @Override
     public String descripcion() {
-        return this.combo.descripcion() +" ,Adicional Papas";
+        return super.descripcion() +" ,Adicional Papas";
     }
 }

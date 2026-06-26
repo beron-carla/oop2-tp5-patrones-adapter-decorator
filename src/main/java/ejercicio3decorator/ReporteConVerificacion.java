@@ -5,8 +5,6 @@ import java.io.File;
 class ReporteConVerificacion extends ReporteDecorator{
     public static final String FILE_ES_NULL_NO_PUEDO_EXPORTAR = "File es NULL; no puedo exportar...";
     public static final String EL_ARCHIVO_YA_EXISTE = "El archivo ya existe...";
-    private String reporte;
-    private ReportExporter exporter;
 
     public ReporteConVerificacion(Reporte reporte) {
         super(reporte);
