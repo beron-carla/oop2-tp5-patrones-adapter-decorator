@@ -10,12 +10,12 @@ public class ConRocklets extends TortaDecorator{
 
     @Override
     public float precio() {
-        return torta.precio() + torta.precio() * PORCENTAJE;
+        return super.precio() + super.precio() * PORCENTAJE;
     }
 
     @Override
     public String descripcion() {
-        return this.descripcion() + "" +
+        return super.descripcion() + "" +
                 "- Con rocklets.";
     }
 }
